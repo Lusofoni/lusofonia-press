@@ -1,12 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- Lusofonia Press -->
   <url>
     <loc>https://lusofoni.github.io/lusofonia-press/</loc>
   </url>
 
   <url>
-    <loc>https://lusofoni.github.io/lusofonia-press/untl-entre-o-asean-e-a-cplp/</loc>
+    <loc>https://lusofoni.github.io/lusofonia-press/filosofia-da-linguagem-2026.html</loc>
+  </url>
+
+  <!-- International Journal of Health and Social Sciences -->
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/issue-1-2026.html</loc>
+  </url>
+
+  <!-- IJHSS Articles: Volume 1, Issue 1 (2026) -->
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-1-nursing-ethics.pdf</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-2-maternal-child-health.pdf</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-3-community-health.pdf</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-4-dengue-prevention.pdf</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-5-blue-economy.pdf</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/journal/articles/article-6-care-for-elderly.pdf</loc>
   </url>
 
 </urlset>
