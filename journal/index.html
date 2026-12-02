@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -207,10 +208,17 @@ li { margin-bottom: 9px; }
 
 .affiliation { color: var(--muted); }
 
+.small {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* PROFESSIONAL FOOTER */
+
 footer {
   background: var(--navy);
   color: #dce5ef;
-  padding: 35px 7%;
+  padding: 48px 7% 25px;
 }
 
 .footer-inner {
@@ -218,13 +226,127 @@ footer {
   margin: auto;
 }
 
-footer a { color: #e8c98f; }
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 35px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255,255,255,.18);
+}
 
-footer p { font-size: 13px; }
+.footer-title {
+  color: #fff;
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
 
-.small {
-  color: var(--muted);
+.footer-description {
+  color: #cbd7e4;
+  font-size: 14px;
+  max-width: 540px;
+}
+
+.footer-issn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 13px;
+  border: 1px solid rgba(232,201,143,.65);
+  border-radius: 4px;
+  color: #f0d6a5;
+  font-weight: bold;
+  letter-spacing: .4px;
+}
+
+.footer-heading {
+  color: #f0d6a5;
+  font-size: 15px;
+  margin: 30px 0 16px;
+  letter-spacing: .5px;
+}
+
+.footer-links p {
+  margin: 7px 0;
   font-size: 13px;
+}
+
+.footer-network {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 13px;
+}
+
+.footer-item {
+  min-height: 125px;
+  padding: 17px;
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 5px;
+}
+
+.footer-item a {
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.footer-item p {
+  color: #cbd7e4;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 8px 0 0;
+}
+
+.footer-crossref-logo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  padding: 4px;
+  background: #fff;
+  border-radius: 4px;
+  margin-bottom: 9px;
+}
+
+.footer-status {
+  display: inline-block;
+  color: #f0d6a5;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+  margin-top: 9px;
+}
+
+.footer-contact {
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255,255,255,.18);
+}
+
+.footer-contact p {
+  font-size: 13px;
+  margin: 7px 0;
+}
+
+.footer-contact a,
+.footer-bottom a {
+  color: #e8c98f;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #cbd7e4;
+  margin: 7px 0;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
 }
 
 @media(max-width:850px) {
@@ -244,6 +366,26 @@ footer p { font-size: 13px; }
   main { padding: 35px 20px; }
 
   h1 { font-size: 34px; }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .footer-network {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-item {
+    min-height: 125px;
+    padding: 13px;
+  }
+}
+
+@media(max-width:420px) {
+  .footer-network {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -577,8 +719,6 @@ footer p { font-size: 13px; }
       </span>
     </li>
 
-  
-
     <li>
       <strong>Dr. João Batista</strong><br>
       <span class="affiliation">
@@ -675,28 +815,224 @@ footer p { font-size: 13px; }
 <footer>
   <div class="footer-inner">
 
-    <h3 style="color:white">
-      International Journal of Health and Social Sciences (IJHSS)
+    <div class="footer-top">
+
+      <div>
+        <h3 class="footer-title">
+          International Journal of Health and Social Sciences (IJHSS)
+        </h3>
+
+        <p class="footer-description">
+          Published by Lusofonia Press, Brazil.
+          Promoting knowledge, research excellence,
+          interdisciplinary dialogue, human well-being,
+          and responsible scholarly communication.
+        </p>
+
+        <div class="footer-issn">
+          ISSN 3086-9420 (ONLINE)
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3 class="footer-heading">Journal Information</h3>
+
+        <p><a href="#about">About the Journal</a></p>
+        <p><a href="#scope">Aims and Scope</a></p>
+        <p><a href="submission.html">Submission Guidelines</a></p>
+        <p><a href="../issue-1-2026.html">Current Issue — Volume 1, Issue 1 (2026)</a></p>
+        <p><a href="#contact">Contact the Publisher</a></p>
+      </div>
+
+    </div>
+
+    <h3 class="footer-heading">
+      Publishing, Identification and Scholarly Resources
     </h3>
 
-    <p>
-      Published by Lusofonia Press.
-    </p>
+    <div class="footer-network">
 
-    <p><strong>ISSN 3086-9420 (Online)</strong></p>
+      <div class="footer-item">
+        <a href="https://www.crossref.org/"
+           target="_blank" rel="noopener noreferrer">
+          <img
+            class="footer-crossref-logo"
+            src="https://assets.crossref.org/logo/member-badges/member-badge-member.svg"
+            alt="Crossref Member Badge">
+        </a>
 
-    <p>
-      Promoting knowledge, research excellence,
-      interdisciplinary dialogue, and human development.
-    </p>
+        <p>
+          DOI registration and scholarly metadata.
+          Membership is held by publisher Lusofonia Press.
+        </p>
 
-    <p>
-      © Lusofonia Press. All rights reserved.
-    </p>
+        <span class="footer-status">Publisher Member</span>
+      </div>
 
-    <p>
-      <a href="../">Lusofonia Press Home</a>
-    </p>
+      <div class="footer-item">
+        <a href="https://cbissn.ibict.br/"
+           target="_blank" rel="noopener noreferrer">
+          CBISSN / Ibict
+        </a>
+
+        <p>
+          Brazilian ISSN Centre under the Instituto Brasileiro
+          de Informação em Ciência e Tecnologia.
+        </p>
+
+        <span class="footer-status">ISSN 3086-9420 Assigned</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://www.scopus.com/"
+           target="_blank" rel="noopener noreferrer">
+          Scopus
+        </a>
+
+        <p>
+          International abstract and citation database.
+          IJHSS has not yet been indexed.
+        </p>
+
+        <span class="footer-status">Future Indexing Target</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://doaj.org/"
+           target="_blank" rel="noopener noreferrer">
+          DOAJ
+        </a>
+
+        <p>
+          Directory of Open Access Journals.
+          IJHSS is not currently listed.
+        </p>
+
+        <span class="footer-status">Indexing Preparation</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://publicationethics.org/"
+           target="_blank" rel="noopener noreferrer">
+          COPE
+        </a>
+
+        <p>
+          International publication ethics guidance
+          informing the journal's ethical procedures.
+        </p>
+
+        <span class="footer-status">Ethics Guidance Reference</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://pkp.sfu.ca/"
+           target="_blank" rel="noopener noreferrer">
+          PKP — Public Knowledge Project
+        </a>
+
+        <p>
+          Scholarly publishing software and open knowledge
+          resources.
+        </p>
+
+        <span class="footer-status">Publishing Resource</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://scholar.google.com/"
+           target="_blank" rel="noopener noreferrer">
+          Google Scholar
+        </a>
+
+        <p>
+          Scholarly search and research discovery service.
+        </p>
+
+        <span class="footer-status">Discovery Resource</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://orcid.org/"
+           target="_blank" rel="noopener noreferrer">
+          ORCID
+        </a>
+
+        <p>
+          Persistent digital researcher identification
+          and academic profile resource.
+        </p>
+
+        <span class="footer-status">Researcher Identification</span>
+      </div>
+
+      <div class="footer-item">
+        <a href="https://www.springernature.com/"
+           target="_blank" rel="noopener noreferrer">
+          Springer Nature
+        </a>
+
+        <p>
+          International scholarly publishing and research
+          information resource.
+        </p>
+
+        <span class="footer-status">Publishing Reference</span>
+      </div>
+
+    </div>
+
+    <div class="footer-contact">
+
+      <h3 class="footer-heading">Publisher Contact</h3>
+
+      <p>
+        <strong>
+          International Journal of Health and Social Sciences (IJHSS)
+        </strong>
+      </p>
+
+      <p>Publisher: Lusofonia Press, Brazil</p>
+
+      <p><strong>ISSN: 3086-9420 (Online)</strong></p>
+
+      <p>
+        Email:
+        <a href="mailto:editorial.lusofon@gmail.com">
+          editorial.lusofon@gmail.com
+        </a>
+      </p>
+
+      <p>
+        ISSN authority:
+        <a href="https://cbissn.ibict.br/"
+           target="_blank" rel="noopener noreferrer">
+          Centro Brasileiro do ISSN (CBISSN)
+        </a>
+      </p>
+
+      <p>
+        <a href="https://lusofoni.github.io/lusofonia-press/">
+          Lusofonia Press Official Website
+        </a>
+      </p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>© Lusofonia Press. All rights reserved.</p>
+
+      <p>
+        International Journal of Health and Social Sciences (IJHSS)
+        | ISSN 3086-9420
+      </p>
+
+      <p>
+        <a href="../">Lusofonia Press Home</a>
+      </p>
+
+    </div>
 
   </div>
 </footer>
