@@ -1,1040 +1,1140 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="International Journal of Health and Social Sciences (IJHSS), an international peer-reviewed open access journal published by Lusofonia Press.">
-<meta name="keywords" content="International Journal of Health and Social Sciences, IJHSS, ISSN 3086-9420, health sciences, nursing, public health, social sciences, Lusofonia Press">
-<meta name="author" content="Lusofonia Press">
+<title>International Journal of Health and Social Sciences (IJHSS)</title>
 
+<meta name="description" content="International Journal of Health and Social Sciences (IJHSS), an international peer-reviewed open access journal published by Lusofonia Press.">
+<meta name="keywords" content="International Journal of Health and Social Sciences, IJHSS, ISSN 3086-9420, health sciences, nursing, public health, social sciences, health ethics, Lusofonia Press">
+<meta name="author" content="Lusofonia Press">
 <meta name="citation_issn" content="3086-9420">
 <meta name="robots" content="index, follow">
 
-<title>International Journal of Health and Social Sciences (IJHSS)</title>
-
 <link rel="canonical" href="https://lusofoni.github.io/lusofonia-press/journal/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="International Journal of Health and Social Sciences (IJHSS)">
+<meta property="og:description" content="An international peer-reviewed open access journal published by Lusofonia Press.">
+<meta property="og:url" content="https://lusofoni.github.io/lusofonia-press/journal/">
 
 <style>
 :root {
-  --navy: #142b49;
-  --blue: #245b82;
-  --gold: #c49a51;
-  --light: #f4f7fa;
-  --text: #283747;
-  --muted: #65758a;
+    --navy: #102b46;
+    --navy-light: #183d60;
+    --gold: #c6a45c;
+    --gold-light: #e5d3a5;
+    --text: #263445;
+    --muted: #64748b;
+    --background: #f5f7fa;
+    --white: #ffffff;
+    --border: #e2e8f0;
 }
 
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: var(--background);
+    line-height: 1.75;
 }
 
 a {
-  color: var(--blue);
-  text-decoration: none;
+    color: var(--navy-light);
+    text-decoration: none;
 }
 
-a:hover { text-decoration: underline; }
+a:hover {
+    color: #9b772d;
+    text-decoration: underline;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+.topbar {
+    background: #0b2035;
+    color: #e8edf3;
+    padding: 9px 0;
+    font-size: 13px;
+    letter-spacing: .3px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
 
 header {
-  background: var(--navy);
-  color: white;
-  padding: 20px 7%;
-}
-
-.header-inner {
-  max-width: 1180px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
+    background: var(--white);
+    border-bottom: 3px solid var(--gold);
 }
 
 .brand {
-  font-size: 19px;
-  font-weight: bold;
-  line-height: 1.4;
-  max-width: 650px;
+    padding: 25px 0 18px;
 }
 
-.brand small {
-  display: block;
-  color: #d5dfeb;
-  font-size: 12px;
-  letter-spacing: 1.5px;
-  font-weight: normal;
-  margin-top: 7px;
+.brand-name {
+    color: var(--navy);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.brand-subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
+    background: var(--navy);
+}
+
+.nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
 }
 
 nav a {
-  color: white;
-  font-size: 13px;
+    display: block;
+    padding: 13px 12px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    background: var(--navy-light);
+    color: var(--gold-light);
+    text-decoration: none;
 }
 
 .hero {
-  background: linear-gradient(120deg, #142b49, #285b7e);
-  color: white;
-  padding: 75px 7% 80px;
+    background: linear-gradient(120deg, #102b46, #1b466b);
+    color: white;
+    padding: 65px 0 60px;
+    border-bottom: 5px solid var(--gold);
 }
 
-.hero-inner {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.eyebrow {
-  color: #e4c58d;
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-h1 {
-  font-size: clamp(32px, 5vw, 52px);
-  line-height: 1.15;
-  max-width: 850px;
-  margin: 18px 0;
+.hero h1 {
+    max-width: 900px;
+    margin: 0 0 15px;
+    font-size: clamp(30px, 5vw, 45px);
+    line-height: 1.2;
 }
 
 .hero p {
-  max-width: 720px;
-  color: #e0e8f1;
-  font-size: 17px;
+    max-width: 820px;
+    color: #e1eaf2;
+    font-size: 17px;
 }
 
-.hero-label {
-  display: inline-block;
-  border: 1px solid #a9c0d5;
-  padding: 7px 14px;
-  margin-top: 12px;
-  font-size: 12px;
-  letter-spacing: 1px;
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
 }
 
-.hero-actions { margin-top: 25px; }
+.hero-meta span {
+    border: 1px solid rgba(255,255,255,.4);
+    padding: 7px 13px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .5px;
+}
 
 main {
-  max-width: 1100px;
-  margin: auto;
-  padding: 45px 25px 70px;
+    padding: 35px 0 60px;
 }
 
-section {
-  margin-bottom: 48px;
-  scroll-margin-top: 25px;
+.section {
+    background: white;
+    margin: 0 0 25px;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    box-shadow: 0 3px 12px rgba(15, 35, 55, .035);
+    scroll-margin-top: 20px;
 }
 
-h2 {
-  color: var(--navy);
-  font-size: 26px;
-  margin-bottom: 12px;
+.section h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin: 0 0 18px;
+    padding-bottom: 11px;
+    border-bottom: 2px solid var(--gold);
 }
 
-h3 { color: var(--blue); }
-
-p { margin-top: 8px; }
-
-.intro {
-  font-size: 18px;
-  color: #47586b;
+.section h3 {
+    color: var(--navy-light);
+    font-size: 18px;
+    margin: 22px 0 8px;
 }
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 17px;
-  margin-top: 22px;
+.section p {
+    margin: 10px 0;
 }
 
-.card {
-  background: var(--light);
-  padding: 22px;
-  border-top: 3px solid var(--gold);
-  border-radius: 4px;
+.section ul {
+    padding-left: 23px;
 }
 
-.card h3 { margin-top: 0; }
+.section li {
+    margin-bottom: 7px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.info-card {
+    background: #f5f7fa;
+    border-left: 4px solid var(--gold);
+    padding: 15px 17px;
+}
+
+.info-card strong {
+    display: block;
+    color: var(--navy);
+    margin-bottom: 3px;
+}
 
 .notice {
-  background: #f8f5ee;
-  border-left: 4px solid var(--gold);
-  padding: 17px 20px;
+    background: #f7f4ec;
+    border-left: 4px solid var(--gold);
+    padding: 15px 18px;
+    margin: 18px 0;
 }
 
-ul, ol { padding-left: 23px; }
-
-li { margin-bottom: 9px; }
-
-.button {
-  display: inline-block;
-  background: var(--gold);
-  color: #142b49;
-  padding: 12px 23px;
-  font-weight: bold;
-  border-radius: 3px;
-  margin-top: 12px;
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 14px;
+    margin-top: 18px;
 }
 
-.button:hover {
-  background: #d7b574;
-  text-decoration: none;
+.board-card {
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: #fff;
 }
 
-.editorial-role {
-  color: var(--navy);
-  border-bottom: 1px solid #dce3eb;
-  padding-bottom: 8px;
-  margin-top: 27px;
+.board-card strong {
+    display: block;
+    color: var(--navy);
 }
 
-.editorial-list li { margin-bottom: 14px; }
-
-.editorial-list strong { color: var(--navy); }
-
-.affiliation { color: var(--muted); }
-
-.small {
-  color: var(--muted);
-  font-size: 13px;
+.board-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 14px;
 }
 
-/* PROFESSIONAL FOOTER */
+.role {
+    color: #96712e !important;
+    font-weight: bold;
+    font-size: 13px !important;
+    margin-bottom: 5px;
+}
+
+.action-link {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 11px 17px;
+    margin: 7px 8px 7px 0;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.action-link:hover {
+    background: var(--navy-light);
+    color: white;
+    text-decoration: none;
+}
 
 footer {
-  background: var(--navy);
-  color: #dce5ef;
-  padding: 48px 7% 25px;
+    background: #0b2035;
+    color: #dbe5ee;
+    padding: 40px 0 20px;
 }
 
-.footer-inner {
-  max-width: 1100px;
-  margin: auto;
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
 }
 
-.footer-top {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 35px;
-  padding-bottom: 30px;
-  border-bottom: 1px solid rgba(255,255,255,.18);
+footer h3 {
+    color: var(--gold-light);
+    font-size: 16px;
+    margin-top: 0;
 }
 
-.footer-title {
-  color: #fff;
-  font-size: 21px;
-  line-height: 1.4;
-  margin: 0 0 12px;
+footer p, footer li {
+    font-size: 13px;
+    color: #d1dce7;
 }
 
-.footer-description {
-  color: #cbd7e4;
-  font-size: 14px;
-  max-width: 540px;
+footer a {
+    color: #f0dcae;
 }
 
-.footer-issn {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 8px 13px;
-  border: 1px solid rgba(232,201,143,.65);
-  border-radius: 4px;
-  color: #f0d6a5;
-  font-weight: bold;
-  letter-spacing: .4px;
-}
-
-.footer-heading {
-  color: #f0d6a5;
-  font-size: 15px;
-  margin: 30px 0 16px;
-  letter-spacing: .5px;
-}
-
-.footer-links p {
-  margin: 7px 0;
-  font-size: 13px;
-}
-
-.footer-network {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 13px;
-}
-
-.footer-item {
-  min-height: 125px;
-  padding: 17px;
-  background: rgba(255,255,255,.07);
-  border: 1px solid rgba(255,255,255,.13);
-  border-radius: 5px;
-}
-
-.footer-item a {
-  color: #fff;
-  font-weight: bold;
-  font-size: 16px;
-}
-
-.footer-item p {
-  color: #cbd7e4;
-  font-size: 12px;
-  line-height: 1.5;
-  margin: 8px 0 0;
-}
-
-.footer-crossref-logo {
-  display: block;
-  width: 88px;
-  height: 88px;
-  object-fit: contain;
-  padding: 4px;
-  background: #fff;
-  border-radius: 4px;
-  margin-bottom: 9px;
-}
-
-.footer-status {
-  display: inline-block;
-  color: #f0d6a5;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: .4px;
-  text-transform: uppercase;
-  margin-top: 9px;
-}
-
-.footer-contact {
-  padding: 24px 0;
-  border-bottom: 1px solid rgba(255,255,255,.18);
-}
-
-.footer-contact p {
-  font-size: 13px;
-  margin: 7px 0;
-}
-
-.footer-contact a,
-.footer-bottom a {
-  color: #e8c98f;
+footer ul {
+    padding-left: 19px;
 }
 
 .footer-bottom {
-  padding-top: 20px;
-  text-align: center;
+    border-top: 1px solid rgba(255,255,255,.2);
+    margin-top: 30px;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    color: #b9c6d3;
 }
 
-.footer-bottom p {
-  font-size: 12px;
-  color: #cbd7e4;
-  margin: 7px 0;
+.footer-badge {
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin: 10px 0;
+    background: white;
+    padding: 5px;
+    border-radius: 3px;
 }
 
-footer a:hover {
-  color: #fff;
-  text-decoration: underline;
-}
+@media (max-width: 650px) {
+    .brand-name {
+        font-size: 21px;
+    }
 
-@media(max-width:850px) {
-  .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+    nav a {
+        padding: 10px 9px;
+        font-size: 12px;
+    }
 
-  nav { gap: 12px; }
-}
+    .hero {
+        padding: 45px 0;
+    }
 
-@media(max-width:700px) {
-  .brand { font-size: 17px; }
+    .section {
+        padding: 21px;
+    }
 
-  .hero { padding: 55px 7%; }
-
-  main { padding: 35px 20px; }
-
-  h1 { font-size: 34px; }
-
-  .footer-top {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .footer-network {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .footer-item {
-    min-height: 125px;
-    padding: 13px;
-  }
-}
-
-@media(max-width:420px) {
-  .footer-network {
-    grid-template-columns: 1fr;
-  }
+    .topbar .container {
+        display: block;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <div class="header-inner">
+<div class="topbar">
+    <div class="container">
+        <span>LUSOFONIA PRESS | International Academic Publishing</span>
+        <span>Brazil | Open Access Academic Publishing</span>
+    </div>
+</div>
 
-    <div class="brand">
-      International Journal of Health and Social Sciences (IJHSS)
-      <small>PUBLISHED BY LUSOFONIA PRESS<br>ISSN 3086-9420 (ONLINE)</small>
+<header>
+    <div class="container brand">
+        <div class="brand-name">LUSOFONIA PRESS</div>
+        <div class="brand-subtitle">International Academic Publishing</div>
     </div>
 
     <nav>
-      <a href="#about">About</a>
-      <a href="#scope">Scope</a>
-      <a href="#review">Peer Review</a>
-      <a href="#ethics">Ethics</a>
-      <a href="#authors">Authors</a>
-      <a href="#editorial">Editorial Board</a>
-      <a href="submission.html">Submissions</a>
-      <a href="../issue-1-2026.html">Current Issue</a>
-      <a href="#contact">Contact</a>
+        <div class="container nav-inner">
+            <a href="https://lusofoni.github.io/lusofonia-press/">Publisher</a>
+            <a href="#about">About</a>
+            <a href="#scope">Aims &amp; Scope</a>
+            <a href="#peer-review">Peer Review</a>
+            <a href="#ethics">Ethics</a>
+            <a href="#open-access">Open Access</a>
+          <a href="#copyright">Copyright</a>
+<a href="#preservation">Archiving</a>
+            <a href="#authors">Authors</a>
+            <a href="#editorial-board">Editorial Board</a>
+            <a href="#submissions">Submissions</a>
+            <a href="#current-issue">Current Issue</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
-
-  </div>
 </header>
 
-<div class="hero">
-  <div class="hero-inner">
+<section class="hero">
+    <div class="container">
+        <h1>International Journal of Health and Social Sciences</h1>
 
-    <div class="eyebrow">INTERNATIONAL SCHOLARLY PUBLICATION</div>
+        <p>
+            Advancing knowledge, interdisciplinary research, human well-being,
+            and ethical practice across health and social sciences.
+        </p>
 
-    <h1>International Journal of Health and Social Sciences (IJHSS)</h1>
+        <div class="hero-meta">
+            <span>ISSN (Online): 3086-9420</span>
+            <span>OPEN ACCESS</span>
+            <span>DOUBLE-BLIND PEER REVIEW</span>
+            <span>INTERNATIONAL JOURNAL</span>
+        </div>
+    </div>
+</section>
+
+<main class="container">
+
+<section class="section" id="about">
+    <h2>About the Journal</h2>
 
     <p>
-      Advancing knowledge, interdisciplinary research,
-      human well-being, and ethical practice across
-      health and social sciences.
+        The <strong>International Journal of Health and Social Sciences (IJHSS)</strong>
+        is an international, peer-reviewed, open access academic journal published
+        by <strong>Lusofonia Press, Brazil</strong>.
     </p>
-
-    <div class="hero-label">
-      IJHSS | ISSN 3086-9420 | OPEN ACCESS | PEER-REVIEWED JOURNAL
-    </div>
-
-    <div class="hero-actions">
-      <a class="button" href="../issue-1-2026.html">
-        Current Issue — Volume 1, Issue 1 (2026)
-      </a>
-    </div>
-
-  </div>
-</div>
-
-<main>
-
-<section id="about">
-  <h2>About the Journal</h2>
-
-  <p class="intro">
-    The International Journal of Health and Social Sciences
-    (IJHSS) is an academic journal established to promote
-    high-quality scholarly research, critical reflection,
-    and interdisciplinary dialogue in health and social
-    sciences.
-  </p>
-
-  <p>
-    Published by Lusofonia Press, IJHSS welcomes original
-    contributions from researchers, academics, healthcare
-    professionals, educators, and scholars from different
-    countries and academic traditions.
-  </p>
-
-  <p>
-    The journal seeks to strengthen the relationship
-    between scientific knowledge, professional practice,
-    social responsibility, and human development.
-  </p>
-
-  <div class="cards">
-
-    <div class="card">
-      <h3>Publisher</h3>
-      <p>Lusofonia Press, Brazil</p>
-    </div>
-
-    <div class="card">
-      <h3>ISSN (Online)</h3>
-      <p><strong>3086-9420</strong></p>
-    </div>
-
-    <div class="card">
-      <h3>Publication Model</h3>
-      <p>Open Access</p>
-    </div>
-
-    <div class="card">
-      <h3>Peer Review</h3>
-      <p>Independent Peer Review</p>
-    </div>
-
-    <div class="card">
-      <h3>Publication Frequency</h3>
-      <p>Two issues per year</p>
-    </div>
-
-  </div>
-
-  <p class="small">
-    <strong>ISSN: 3086-9420 (Online)</strong><br>
-    Assigned by the Brazilian ISSN Centre (CBISSN).
-    The inaugural issue, Volume 1, Issue 1 (2026), is available online.
-  </p>
-</section>
-
-<section id="scope">
-  <h2>Aims and Scope</h2>
-
-  <p>
-    IJHSS provides an interdisciplinary platform for
-    research addressing contemporary challenges in
-    health, society, education, and human development.
-  </p>
-
-  <div class="cards">
-
-    <div class="card">
-      <h3>Health and Nursing Sciences</h3>
-      <p>
-        Nursing practice, clinical care, maternal and child
-        health, community health, and healthcare quality.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Public Health</h3>
-      <p>
-        Epidemiology, disease prevention, health promotion,
-        health policy, and health systems.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Health Ethics and Philosophy</h3>
-      <p>
-        Bioethics, professional ethics, philosophy of care,
-        human dignity, and ethical responsibilities.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Education and Social Sciences</h3>
-      <p>
-        Educational research, sociology, psychology,
-        social development, culture, and public policy.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<section id="articles">
-  <h2>Types of Contributions</h2>
-
-  <ul>
-    <li>Original Research Articles</li>
-    <li>Narrative and Integrative Literature Reviews</li>
-    <li>Systematic Reviews and Scoping Reviews</li>
-    <li>Case Studies and Case Reports</li>
-    <li>Short Communications and Research Perspectives</li>
-  </ul>
-
-  <p>
-    All submissions must demonstrate academic relevance,
-    methodological transparency, and appropriate ethical
-    standards.
-  </p>
-</section>
-
-<section id="review">
-  <h2>Peer Review Policy</h2>
-
-  <p>
-    IJHSS is committed to a fair, independent, and
-    academically rigorous peer-review process.
-    Manuscripts may be evaluated by qualified reviewers
-    with relevant expertise.
-  </p>
-
-  <p>
-    Manuscripts will first undergo editorial screening
-    for relevance, originality, academic quality, and
-    compliance with the journal's submission requirements.
-  </p>
-
-  <p>
-    Suitable manuscripts will be evaluated by independent
-    qualified reviewers. Editorial decisions will be based
-    on scholarly merit, methodological quality, relevance,
-    and reviewers' recommendations.
-  </p>
-</section>
-
-<section id="ethics">
-  <h2>Publication Ethics</h2>
-
-  <p>
-    IJHSS is committed to responsible scholarly publishing,
-    academic integrity, transparency, and the protection
-    of research participants.
-  </p>
-
-  <ul>
-    <li>Originality and prevention of plagiarism.</li>
-    <li>Disclosure of conflicts of interest.</li>
-    <li>Transparent authorship and contributions.</li>
-    <li>Research ethics approval where applicable.</li>
-    <li>Informed consent and protection of participants.</li>
-    <li>Responsible handling of corrections and retractions.</li>
-  </ul>
-
-  <p>
-    The journal's publication ethics procedures are informed
-    by recognized international scholarly publishing standards,
-    including guidance from the Committee on Publication Ethics (COPE).
-  </p>
-</section>
-
-<section id="access">
-  <h2>Open Access Policy</h2>
-
-  <p>
-    IJHSS provides immediate open access to its published
-    scholarly content, supporting the global exchange of
-    knowledge and wider access to academic research.
-  </p>
-
-  <p>
-    IJHSS does not charge submission fees, article processing
-    charges (APCs), or publication fees during its initial
-    publication stage. Any future changes to this policy will
-    be communicated transparently and in advance.
-  </p>
-
-  <p>
-    Licensing, copyright, and digital archiving policies
-    are described in the journal's publication guidelines.
-  </p>
-</section>
-
-<section id="authors">
-  <h2>Information for Authors</h2>
-
-  <p>
-    Authors are invited to submit manuscripts in clear
-    academic English or Portuguese, following the journal's
-    requirements for structure, references, research ethics,
-    and declarations.
-  </p>
-
-  <div class="notice">
-
-    <strong>Manuscript Submission</strong>
 
     <p>
-      Authors are invited to consult the journal's
-      submission guidelines before preparing their manuscripts.
-      Please review the requirements and submission procedures
-      available on the journal's dedicated submissions page.
+        IJHSS provides an academic platform for the dissemination of original
+        research, critical analysis, theoretical contributions, and interdisciplinary
+        scholarship addressing contemporary issues in health, society, education,
+        ethics, and human development.
     </p>
 
-    <a class="button" href="submission.html">
-      View Submission Guidelines
+    <p>
+        The journal seeks to encourage rigorous academic inquiry, international
+        scholarly exchange, and research that contributes to the advancement of
+        knowledge and the improvement of human well-being.
+    </p>
+
+    <div class="info-grid">
+        <div class="info-card">
+            <strong>Journal Title</strong>
+            International Journal of Health and Social Sciences
+        </div>
+
+        <div class="info-card">
+            <strong>Abbreviation</strong>
+            Int. J. Health Soc. Sci.
+        </div>
+
+        <div class="info-card">
+            <strong>ISSN (Online)</strong>
+            3086-9420
+        </div>
+
+        <div class="info-card">
+            <strong>Publisher</strong>
+            Lusofonia Press, Brazil
+        </div>
+
+        <div class="info-card">
+            <strong>Publication Frequency</strong>
+            Biannual (two issues per year)
+        </div>
+
+        <div class="info-card">
+            <strong>Languages</strong>
+            English and Portuguese
+        </div>
+
+        <div class="info-card">
+            <strong>Access Model</strong>
+            Open Access
+        </div>
+
+        <div class="info-card">
+            <strong>Review Model</strong>
+            Double-Blind Peer Review
+        </div>
+    </div>
+
+    <div class="notice">
+        The journal's online ISSN, 3086-9420, has been assigned through the
+        Brazilian ISSN Centre (CBISSN), under the Brazilian Institute of
+        Information in Science and Technology (Ibict).
+    </div>
+</section>
+
+<section class="section" id="scope">
+    <h2>Aims and Scope</h2>
+
+    <h3>Aims</h3>
+
+    <p>
+        The International Journal of Health and Social Sciences aims to promote
+        high-quality academic research and interdisciplinary dialogue on issues
+        affecting health, society, human dignity, and sustainable development.
+        The journal welcomes theoretical, empirical, methodological, and
+        practice-oriented contributions that expand scholarly understanding
+        and inform professional practice and public policy.
+    </p>
+
+    <h3>Scope</h3>
+
+    <p>IJHSS welcomes scholarly contributions in areas including, but not limited to:</p>
+
+    <ul>
+        <li>Health Sciences and Nursing;</li>
+        <li>Public Health and Community Health;</li>
+        <li>Health Policy, Health Systems, and Health Administration;</li>
+        <li>Health Ethics, Bioethics, and Philosophy of Health;</li>
+        <li>Social Sciences and Social Policy;</li>
+        <li>Education, Educational Policy, and Human Development;</li>
+        <li>Community Development and Social Well-being;</li>
+        <li>Environmental Health and Sustainable Development;</li>
+        <li>Social and Cultural Dimensions of Health;</li>
+        <li>Interdisciplinary Studies connecting health and society.</li>
+    </ul>
+
+    <h3>Interdisciplinary Academic Orientation</h3>
+
+    <p>
+        IJHSS adopts an interdisciplinary academic orientation, recognizing
+        that contemporary challenges in health and human well-being require
+        integrated perspectives from health sciences, social sciences,
+        humanities, education, philosophy, ethics, and public policy.
+    </p>
+
+    <p>
+        The journal encourages scholarly contributions that bridge disciplinary
+        boundaries, promote methodological diversity, and advance critical
+        understanding of the relationships between individuals, communities,
+        institutions, and society.
+    </p>
+
+    <p>
+        IJHSS particularly welcomes research connecting scientific knowledge
+        with social transformation, equitable healthcare, human dignity,
+        sustainable development, and evidence-informed public policies.
+    </p>
+
+    <h3>Types of Contributions</h3>
+
+    <ul>
+        <li>Original research articles;</li>
+        <li>Narrative and integrative literature reviews;</li>
+        <li>Systematic reviews and scoping reviews;</li>
+        <li>Case studies and case reports;</li>
+        <li>Short communications and research perspectives;</li>
+        <li>Critical and theoretical academic contributions.</li>
+    </ul>
+</section>
+
+<section class="section" id="peer-review">
+    <h2>Peer Review Policy</h2>
+
+    <p>
+        The International Journal of Health and Social Sciences applies a
+        <strong>double-blind peer review</strong> process to manuscripts
+        considered suitable for external academic evaluation.
+    </p>
+
+    <h3>Double-Blind Review Principle</h3>
+
+    <p>
+        Under this model, the identities of authors and reviewers are concealed
+        from one another throughout the peer review process. Authors are not
+        informed of the identities of reviewers, and reviewers do not receive
+        identifying information about the authors.
+    </p>
+
+    <h3>Editorial Assessment</h3>
+
+    <p>
+        Submitted manuscripts undergo an initial editorial assessment to
+        determine their relevance to the journal's aims and scope, originality,
+        academic quality, methodological appropriateness, and compliance
+        with submission requirements.
+    </p>
+
+    <h3>External Peer Review</h3>
+
+    <p>
+        Manuscripts considered appropriate for external evaluation are
+        assessed by independent reviewers with relevant academic or
+        professional expertise. Reviewers are invited to provide objective,
+        constructive, and evidence-based assessments of the scholarly
+        contribution and quality of the manuscript.
+    </p>
+
+    <h3>Editorial Decisions</h3>
+
+    <p>
+        Editorial decisions are based on the academic merit of the manuscript,
+        its methodological quality, relevance to the journal, and the
+        recommendations received through the review process.
+    </p>
+
+    <p>Possible editorial decisions include:</p>
+
+    <ul>
+        <li>Acceptance;</li>
+        <li>Acceptance subject to minor revisions;</li>
+        <li>Major revisions and further evaluation;</li>
+        <li>Rejection.</li>
+    </ul>
+
+    <h3>Confidentiality and Independence</h3>
+
+    <p>
+        Editors and reviewers are expected to maintain the confidentiality
+        of submitted manuscripts and to disclose any potential conflicts
+        of interest. Editorial decisions should be made independently
+        and without discrimination or inappropriate influence.
+    </p>
+
+    <p>
+        The journal seeks to ensure that peer review is fair, impartial,
+        academically rigorous, and respectful of the principles of
+        responsible scholarly publishing.
+    </p>
+</section>
+
+<section class="section" id="ethics">
+    <h2>Publication Ethics and Research Integrity</h2>
+
+    <p>
+        IJHSS is committed to maintaining responsible academic publishing
+        practices and promoting integrity, transparency, and accountability
+        throughout the editorial and publication process.
+    </p>
+
+    <h3>Originality and Plagiarism</h3>
+
+    <p>
+        Manuscripts must represent original scholarly work. Authors are
+        responsible for ensuring that their submissions properly acknowledge
+        the ideas, sources, data, and contributions of others. Plagiarism,
+        fabricated data, falsification, and other forms of research misconduct
+        are unacceptable.
+    </p>
+
+    <h3>Authorship and Contributions</h3>
+
+    <p>
+        All individuals listed as authors should have made meaningful
+        scholarly contributions to the work and should accept responsibility
+        for the integrity of their contributions.
+    </p>
+
+    <h3>Conflicts of Interest</h3>
+
+    <p>
+        Authors, reviewers, and editors should disclose financial,
+        professional, institutional, or personal relationships that may
+        influence, or reasonably appear to influence, their academic
+        judgment.
+    </p>
+
+    <h3>Research Involving Human Participants</h3>
+
+    <p>
+        Research involving human participants should comply with applicable
+        ethical standards and institutional requirements. Authors should
+        provide information about relevant ethics approval and informed
+        consent where applicable.
+    </p>
+
+    <h3>Corrections and Retractions</h3>
+
+    <p>
+        Where significant errors or ethical concerns are identified after
+        publication, the journal may consider appropriate editorial action,
+        including corrections, expressions of concern, or retractions,
+        depending on the circumstances and available evidence.
+    </p>
+
+    <h3>Ethical Guidance</h3>
+
+    <p>
+        The journal's publication ethics principles are informed by
+        recognized guidance on responsible scholarly publishing,
+        including resources and recommendations published by the
+        Committee on Publication Ethics (COPE).
+    </p>
+
+    <p>
+        Reference to COPE guidance does not imply that IJHSS or Lusofonia
+        Press is a COPE member.
+    </p>
+</section>
+
+<section class="section" id="open-access">
+    <h2>Open Access Policy</h2>
+
+    <p>
+        IJHSS is an open access journal. Readers are able to access published
+        articles through the journal website without subscription barriers.
+        The journal supports the broad dissemination of academic knowledge
+        and the accessibility of scholarly research to the international
+        academic community.
+    </p>
+
+    <h3>Publication Fees</h3>
+
+    <p>
+        During its initial publication stage, IJHSS does not charge
+        submission fees, article processing charges (APCs), or publication
+        fees.
+    </p>
+
+    <p>
+        Any future change to this policy will be communicated transparently
+        through the journal's official website before implementation.
+    </p>
+
+    <h3>Access to Published Articles</h3>
+
+    <p>
+        Published articles are made available through the journal's official
+        website. Readers are encouraged to cite published works using their
+        assigned Digital Object Identifiers (DOIs), where available.
+    </p>
+</section>
+
+<section class="section" id="copyright">
+    <h2>Copyright and Licensing</h2>
+
+    <p>
+        IJHSS recognizes the importance of transparent copyright and
+        licensing information in scholarly publishing.
+    </p>
+
+    <p>
+        The copyright holder and applicable reuse or licensing conditions
+        for each published article must be identified in the relevant
+        article record or publication documentation. Readers and authors
+        should consult the specific article information before reproducing,
+        distributing, or adapting published material.
+    </p>
+
+    <p>
+        The journal does not imply the application of a particular
+        Creative Commons licence unless that licence is explicitly
+        identified in the relevant publication.
+    </p>
+</section>
+
+<section class="section" id="preservation">
+    <h2>Digital Archiving and Preservation</h2>
+
+    <p>
+        IJHSS maintains its published content through its official online
+        journal website and publication archive. The journal recognizes
+        the importance of long-term digital preservation and continued
+        access to scholarly publications.
+    </p>
+
+    <p>
+        No external digital preservation service or preservation network
+        membership is claimed on this page unless formally established
+        and identified by the publisher.
+    </p>
+</section>
+
+<section class="section" id="authors">
+    <h2>Information for Authors</h2>
+
+    <p>
+        Authors are invited to submit original scholarly manuscripts
+        relevant to the aims and scope of IJHSS. Submissions should
+        demonstrate academic integrity, clarity of argument, appropriate
+        methodology, and engagement with relevant scholarly literature.
+    </p>
+
+    <h3>Before Submission</h3>
+
+    <ul>
+        <li>Ensure that the manuscript is original and has not been published elsewhere;</li>
+        <li>Ensure that all sources are properly cited and referenced;</li>
+        <li>Confirm that all listed authors have approved the submission;</li>
+        <li>Disclose relevant conflicts of interest;</li>
+        <li>Include applicable research ethics and consent information;</li>
+        <li>Prepare the manuscript in accordance with the journal's submission guidelines.</li>
+    </ul>
+
+    <p>
+        Authors should consult the complete submission guidelines before
+        sending a manuscript to the editorial office.
+    </p>
+
+    <a class="action-link"
+       href="https://lusofoni.github.io/lusofonia-press/journal/submission.html">
+       Author Guidelines and Submission Instructions
+    </a>
+</section>
+
+<section class="section" id="editorial-board">
+    <h2>Editorial Board</h2>
+
+    <p>
+        The Editorial Board provides academic guidance and contributes
+        to the journal's scholarly direction, editorial standards,
+        and international academic engagement.
+    </p>
+
+    <div class="board-grid">
+
+        <div class="board-card">
+            <span class="role">Editor-in-Chief</span>
+            <strong>Prof. Dr. Marcia Debora Cheschi</strong>
+            <span>Universidade Federal de São Paulo, Brazil</span>
+        </div>
+
+        <div class="board-card">
+            <span class="role">Associate Editor</span>
+            <strong>Prof. Dr. Carlos de Deus</strong>
+            <span>University of Évora, Portugal</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Helen McKilop</strong>
+            <span>Queensland University, Australia</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Duarte da Costa Barreto</strong>
+            <span>Universitas Gadjah Mada, Indonesia</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Natalino da Costa Soares</strong>
+            <span>Universidade Católica Timorense, Timor-Leste</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. João Batista</strong>
+            <span>Universitas Katolik Widya Mandira (UNWIRA), Indonesia</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Nona Asumpta</strong>
+            <span>Universitas Nusa Cendana, Indonesia</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Mark Steven</strong>
+            <span>University of Oxford, United Kingdom</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Nilton do Rosario</strong>
+            <span>Universidade do Minho, Portugal</span>
+        </div>
+
+        <div class="board-card">
+            <strong>Dr. Francisco Manchado</strong>
+            <span>Universidade Federal de São Paulo, Brazil</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="submissions">
+    <h2>Submissions</h2>
+
+    <p>
+        IJHSS welcomes submissions from researchers, academics,
+        university lecturers, and professionals whose scholarly work
+        contributes to the journal's areas of interest.
+    </p>
+
+    <p>
+        Authors should review the journal's submission guidelines
+        and prepare their manuscripts before contacting the editorial
+        office.
+    </p>
+
+    <a class="action-link"
+       href="https://lusofoni.github.io/lusofonia-press/journal/submission.html">
+       View Submission Guidelines
     </a>
 
-  </div>
+    <a class="action-link"
+       href="mailto:editorial.lusofon@gmail.com">
+       Contact Editorial Office
+    </a>
 </section>
 
-<section id="editorial">
-  <h2>Editorial Board</h2>
-
-  <p>
-    The International Journal of Health and Social Sciences (IJHSS)
-    is supported by an international editorial board representing
-    academic institutions and scholarly communities across
-    different countries and disciplines.
-  </p>
-
-  <h3 class="editorial-role">Editor-in-Chief</h3>
-
-  <p>
-    <strong>Prof. Dr. Marcia Debora Cheschi</strong><br>
-    <span class="affiliation">
-      Universidade Federal de São Paulo, Brazil
-    </span>
-  </p>
-
-  <h3 class="editorial-role">Associate Editor</h3>
-
-  <p>
-    <strong>Prof. Dr. Carlos de Deus</strong><br>
-    <span class="affiliation">
-      University of Évora, Portugal
-    </span>
-  </p>
-
-  <h3 class="editorial-role">Editorial Board Members</h3>
-
-  <ol class="editorial-list">
-
-    <li>
-      <strong>Dr. Helen McKilop</strong><br>
-      <span class="affiliation">
-        Queensland University, Australia
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Duarte da Costa Barreto</strong><br>
-      <span class="affiliation">
-        Universitas Gadjah Mada, Indonesia
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Natalino da Costa Soares</strong><br>
-      <span class="affiliation">
-        Universidade Católica Timorense, Timor-Leste
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. João Batista</strong><br>
-      <span class="affiliation">
-        Universitas Katolik Widya Mandira (UNWIRA), Indonesia
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Nona Asumpta</strong><br>
-      <span class="affiliation">
-        Universitas Nusa Cendana, Indonesia
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Mark Steven</strong><br>
-      <span class="affiliation">
-        University of Oxford, United Kingdom
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Nilton do Rosario</strong><br>
-      <span class="affiliation">
-        Universidade do Minho, Portugal
-      </span>
-    </li>
-
-    <li>
-      <strong>Dr. Francisco Manchado</strong><br>
-      <span class="affiliation">
-        Universidade Federal de São Paulo, Brazil
-      </span>
-    </li>
-
-  </ol>
-</section>
-
-<section id="archives">
-  <h2>Journal Archives</h2>
-
-  <div class="notice">
+<section class="section" id="current-issue">
+    <h2>Current Issue</h2>
 
     <h3>Volume 1, Issue 1 (2026)</h3>
 
     <p>
-      The inaugural issue of the International Journal of
-      Health and Social Sciences (IJHSS), published by
-      Lusofonia Press, Brazil.
+        The inaugural issue of the International Journal of Health and
+        Social Sciences represents the beginning of the journal's
+        commitment to interdisciplinary academic research and
+        international scholarly communication.
     </p>
 
     <p>
-      Explore the first issue, including its published
-      articles, author information, and DOI metadata.
+        Published: 23 November 2026
     </p>
 
-    <a class="button" href="../issue-1-2026.html">
-      View Current Issue — Volume 1, Issue 1 (2026)
+    <a class="action-link"
+       href="https://lusofoni.github.io/lusofonia-press/issue-1-2026.html">
+       View Current Issue
     </a>
-
-  </div>
 </section>
 
-<section id="contact">
-  <h2>Contact the Publisher</h2>
+<section class="section" id="indexing">
+    <h2>Abstracting, Indexing and Scholarly Resources</h2>
 
-  <p>
-    <strong>
-      International Journal of Health and Social Sciences (IJHSS)
-    </strong>
-  </p>
+    <p>
+        IJHSS is developing its scholarly visibility and working toward
+        broader international discoverability. The following resources
+        are presented for identification and reference; their inclusion
+        does not imply that the journal is indexed, accredited, endorsed,
+        or affiliated with each organization.
+    </p>
 
-  <p>Publisher: Lusofonia Press, Brazil</p>
+    <ul>
+        <li>
+            <strong>Crossref:</strong>
+          Lusofonia Press is a Crossref member. The publisher registers
+Digital Object Identifiers (DOIs) for eligible publications,
+including scholarly journal content.
+            <a href="https://www.crossref.org/" target="_blank" rel="noopener">
+                Crossref
+            </a>
+        </li>
 
-  <p><strong>ISSN: 3086-9420 (Online)</strong></p>
+        <li>
+            <strong>Google Scholar:</strong>
+            Scholarly discovery resource.
+            <a href="https://scholar.google.com/" target="_blank" rel="noopener">
+                Google Scholar
+            </a>
+        </li>
 
-  <p>
-    Email:
-    <a href="mailto:editorial.lusofon@gmail.com">
-      editorial.lusofon@gmail.com
-    </a>
-  </p>
+        <li>
+            <strong>ORCID:</strong>
+            Researcher identification and scholarly record resource.
+            <a href="https://orcid.org/" target="_blank" rel="noopener">
+                ORCID
+            </a>
+        </li>
 
-  <p>
-    Website:
-    <a href="https://lusofoni.github.io/lusofonia-press/">
-      Lusofonia Press Official Website
-    </a>
-  </p>
+        <li>
+            <strong>DOAJ:</strong>
+            Directory of Open Access Journals; an indexing objective
+            for future development.
+            <a href="https://doaj.org/" target="_blank" rel="noopener">
+                DOAJ
+            </a>
+        </li>
+
+        <li>
+            <strong>Scopus:</strong>
+            International abstracting and indexing database; a
+            future development objective.
+            <a href="https://www.scopus.com/" target="_blank" rel="noopener">
+                Scopus
+            </a>
+        </li>
+
+        <li>
+            <strong>Web of Science:</strong>
+            International research indexing platform.
+            <a href="https://www.webofscience.com/" target="_blank" rel="noopener">
+                Web of Science
+            </a>
+        </li>
+
+        <li>
+            <strong>COPE:</strong>
+            Publication ethics guidance and resources.
+            <a href="https://publicationethics.org/" target="_blank" rel="noopener">
+                Committee on Publication Ethics
+            </a>
+        </li>
+
+        <li>
+            <strong>PKP:</strong>
+            Open-source scholarly publishing resources.
+            <a href="https://pkp.sfu.ca/" target="_blank" rel="noopener">
+                Public Knowledge Project
+            </a>
+        </li>
+
+        <li>
+            <strong>Springer Nature:</strong>
+            Scholarly publishing and research resource.
+            <a href="https://www.springernature.com/" target="_blank" rel="noopener">
+                Springer Nature
+            </a>
+        </li>
+
+        <li>
+            <strong>ISSN International Centre:</strong>
+            International ISSN network information.
+            <a href="https://www.issn.org/" target="_blank" rel="noopener">
+                ISSN International Centre
+            </a>
+        </li>
+    </ul>
+
+    <div class="notice">
+        IJHSS does not claim current indexing in DOAJ, Scopus, or Web of Science.
+        Any future indexing status will be updated only after formal confirmation
+        by the relevant database.
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact the Journal</h2>
+
+    <p>
+        For editorial enquiries, manuscript-related questions,
+        and academic correspondence, please contact the editorial office.
+    </p>
+
+    <p>
+        <strong>International Journal of Health and Social Sciences (IJHSS)</strong><br>
+        Publisher: Lusofonia Press<br>
+        Brazil
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:editorial.lusofon@gmail.com">
+            editorial.lusofon@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <strong>Journal Website:</strong>
+        <a href="https://lusofoni.github.io/lusofonia-press/journal/">
+            https://lusofoni.github.io/lusofonia-press/journal/
+        </a>
+    </p>
 </section>
 
 </main>
 
 <footer>
-  <div class="footer-inner">
+    <div class="container">
 
-    <div class="footer-top">
+        <div class="footer-grid">
 
-      <div>
-        <h3 class="footer-title">
-          International Journal of Health and Social Sciences (IJHSS)
-        </h3>
+            <div>
+                <h3>LUSOFONIA PRESS</h3>
 
-        <p class="footer-description">
-          Published by Lusofonia Press, Brazil.
-          Promoting knowledge, research excellence,
-          interdisciplinary dialogue, human well-being,
-          and responsible scholarly communication.
-        </p>
+                <p>
+                    International Academic Publishing
+                </p>
 
-        <div class="footer-issn">
-          ISSN 3086-9420 (ONLINE)
+                <p>
+                    Publisher of the International Journal of Health
+                    and Social Sciences (IJHSS).
+                </p>
+
+                <p>
+                    Brazil
+                </p>
+            </div>
+
+            <div>
+                <h3>Journal Information</h3>
+
+                <ul>
+                    <li>ISSN (Online): 3086-9420</li>
+                    <li>Open Access</li>
+                    <li>Double-Blind Peer Review</li>
+                    <li>Biannual Publication</li>
+                    <li>English and Portuguese</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Publishing and Scholarly Resources</h3>
+
+                <p>
+                    <a href="https://www.crossref.org/" target="_blank" rel="noopener">
+                        Crossref
+                    </a>
+                    — Lusofonia Press membership
+                </p>
+
+                <img
+                    class="footer-badge"
+                    src="https://assets.crossref.org/logo/member-badges/member-badge-member.svg"
+                    alt="Crossref Member"
+                    loading="lazy">
+
+                <p>
+                    <a href="https://www.issn.org/" target="_blank" rel="noopener">
+                        ISSN International Centre
+                    </a>
+                    — ISSN information
+                </p>
+
+                <p>
+                    <a href="https://publicationethics.org/" target="_blank" rel="noopener">
+                        COPE
+                    </a>
+                    — Publication ethics guidance
+                </p>
+            </div>
+
+            <div>
+                <h3>Useful Links</h3>
+
+                <ul>
+                    <li><a href="#about">About IJHSS</a></li>
+                    <li><a href="#scope">Aims and Scope</a></li>
+                    <li><a href="#peer-review">Peer Review Policy</a></li>
+                    <li><a href="#ethics">Publication Ethics</a></li>
+                    <li><a href="#editorial-board">Editorial Board</a></li>
+                    <li>
+                        <a href="https://lusofoni.github.io/lusofonia-press/journal/submission.html">
+                            Author Guidelines
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://lusofoni.github.io/lusofonia-press/issue-1-2026.html">
+                            Current Issue
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
-      </div>
 
-      <div class="footer-links">
-        <h3 class="footer-heading">Journal Information</h3>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Lusofonia Press. All rights reserved.
+            </p>
 
-        <p><a href="#about">About the Journal</a></p>
-        <p><a href="#scope">Aims and Scope</a></p>
-        <p><a href="submission.html">Submission Guidelines</a></p>
-        <p><a href="../issue-1-2026.html">Current Issue — Volume 1, Issue 1 (2026)</a></p>
-        <p><a href="#contact">Contact the Publisher</a></p>
-      </div>
-
-    </div>
-
-    <h3 class="footer-heading">
-      Publishing, Identification and Scholarly Resources
-    </h3>
-
-    <div class="footer-network">
-
-      <div class="footer-item">
-        <a href="https://www.crossref.org/"
-           target="_blank" rel="noopener noreferrer">
-          <img
-            class="footer-crossref-logo"
-            src="https://assets.crossref.org/logo/member-badges/member-badge-member.svg"
-            alt="Crossref Member Badge">
-        </a>
-
-        <p>
-          DOI registration and scholarly metadata.
-          Membership is held by publisher Lusofonia Press.
-        </p>
-
-        <span class="footer-status">Publisher Member</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://cbissn.ibict.br/"
-           target="_blank" rel="noopener noreferrer">
-          CBISSN / Ibict
-        </a>
-
-        <p>
-          Brazilian ISSN Centre under the Instituto Brasileiro
-          de Informação em Ciência e Tecnologia.
-        </p>
-
-        <span class="footer-status">ISSN 3086-9420 Assigned</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://www.scopus.com/"
-           target="_blank" rel="noopener noreferrer">
-          Scopus
-        </a>
-
-        <p>
-          International abstract and citation database.
-          IJHSS has not yet been indexed.
-        </p>
-
-        <span class="footer-status">Future Indexing Target</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://doaj.org/"
-           target="_blank" rel="noopener noreferrer">
-          DOAJ
-        </a>
-
-        <p>
-          Directory of Open Access Journals.
-          IJHSS is not currently listed.
-        </p>
-
-        <span class="footer-status">Indexing Preparation</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://publicationethics.org/"
-           target="_blank" rel="noopener noreferrer">
-          COPE
-        </a>
-
-        <p>
-          International publication ethics guidance
-          informing the journal's ethical procedures.
-        </p>
-
-        <span class="footer-status">Ethics Guidance Reference</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://pkp.sfu.ca/"
-           target="_blank" rel="noopener noreferrer">
-          PKP — Public Knowledge Project
-        </a>
-
-        <p>
-          Scholarly publishing software and open knowledge
-          resources.
-        </p>
-
-        <span class="footer-status">Publishing Resource</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://scholar.google.com/"
-           target="_blank" rel="noopener noreferrer">
-          Google Scholar
-        </a>
-
-        <p>
-          Scholarly search and research discovery service.
-        </p>
-
-        <span class="footer-status">Discovery Resource</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://orcid.org/"
-           target="_blank" rel="noopener noreferrer">
-          ORCID
-        </a>
-
-        <p>
-          Persistent digital researcher identification
-          and academic profile resource.
-        </p>
-
-        <span class="footer-status">Researcher Identification</span>
-      </div>
-
-      <div class="footer-item">
-        <a href="https://www.springernature.com/"
-           target="_blank" rel="noopener noreferrer">
-          Springer Nature
-        </a>
-
-        <p>
-          International scholarly publishing and research
-          information resource.
-        </p>
-
-        <span class="footer-status">Publishing Reference</span>
-      </div>
+            <p>
+                International Journal of Health and Social Sciences (IJHSS)
+                | ISSN 3086-9420
+            </p>
+        </div>
 
     </div>
-
-    <div class="footer-contact">
-
-      <h3 class="footer-heading">Publisher Contact</h3>
-
-      <p>
-        <strong>
-          International Journal of Health and Social Sciences (IJHSS)
-        </strong>
-      </p>
-
-      <p>Publisher: Lusofonia Press, Brazil</p>
-
-      <p><strong>ISSN: 3086-9420 (Online)</strong></p>
-
-      <p>
-        Email:
-        <a href="mailto:editorial.lusofon@gmail.com">
-          editorial.lusofon@gmail.com
-        </a>
-      </p>
-
-      <p>
-        ISSN authority:
-        <a href="https://cbissn.ibict.br/"
-           target="_blank" rel="noopener noreferrer">
-          Centro Brasileiro do ISSN (CBISSN)
-        </a>
-      </p>
-
-      <p>
-        <a href="https://lusofoni.github.io/lusofonia-press/">
-          Lusofonia Press Official Website
-        </a>
-      </p>
-
-    </div>
-
-    <div class="footer-bottom">
-
-      <p>© Lusofonia Press. All rights reserved.</p>
-
-      <p>
-        International Journal of Health and Social Sciences (IJHSS)
-        | ISSN 3086-9420
-      </p>
-
-      <p>
-        <a href="../">Lusofonia Press Home</a>
-      </p>
-
-    </div>
-
-  </div>
 </footer>
 
 </body>
