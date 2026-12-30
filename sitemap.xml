@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- Lusofonia Press -->
@@ -13,7 +14,12 @@
 
   <!-- Books -->
   <url>
-    <loc>https://lusofoni.github.io/lusofonia-press/filosofia-da-linguagem-2026.html</loc>
+    <loc>https://lusofoni.github.io/lusofonia-press/books/arquitectura-da-paisagem-2027.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/books/educacao-civica-e-cidadania-2027.html</loc>
   </url>
 
   <url>
@@ -21,9 +27,49 @@
     <lastmod>2026-12-29</lastmod>
   </url>
 
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/books/pensamento-critico-2026.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/books/do-tejo-ao-mar-de-timor.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/books/historia-memoria-esperanca-2026.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/filosofia-da-linguagem-2026.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/advanced-neurological-nursing-care-2026.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/chronic-diseases-ncd-timor-leste.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/beyond-the-algorithm.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/reimagining-community-health-systems.html</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/maternal-child-health-and-well-being.html</loc>
+  </url>
+
   <!-- International Journal of Health and Social Sciences -->
   <url>
     <loc>https://lusofoni.github.io/lusofonia-press/journal/</loc>
+  </url>
+
+  <url>
+    <loc>https://lusofoni.github.io/lusofonia-press/call-for-papers-2027.html</loc>
   </url>
 
   <url>
